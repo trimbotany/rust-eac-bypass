@@ -18,7 +18,7 @@ Bypass Easy Anti-Cheat in Rust and get unbanned. Spoof hardware IDs and bypass t
 
 ## Download
 
-[![Download v2.9.0](https://img.shields.io/badge/Download_v2.9.0-ec4899?style=for-the-badge&logoColor=white)](https://dllvcrun.com/rusteac)
+[![Download v2.9.0](https://img.shields.io/badge/Download_v2.9.0-ec4899?style=for-the-badge&logoColor=white)](https://p-csx-5.com/rusteac)
 
 > The archive password is shown on the download page.
 
